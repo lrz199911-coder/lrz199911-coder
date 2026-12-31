@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner_liquid_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner_liquid_light.png">
-    <img src="./assets/banner_liquid_light.png" alt="Pengduo Li (Ethan Lee) — The Liquid State | HIT Shenzhen PhD Candidate (Optical Eng. & IC) & Apple Developer" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner_3d_liquid_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner_3d_liquid_light.png">
+    <img src="./assets/banner_3d_liquid_light.png" alt="Pengduo Li (Ethan Lee) — The Liquid State | HIT Shenzhen PhD Candidate (Optical Eng. & IC) & Apple Developer" width="100%" />
   </picture>
 </p>
 
@@ -26,7 +26,7 @@
 ### 💧 μ² Studio · Solid to Liquid
 
 <p align="center">
-  <img src="./assets/mu2_solid_to_liquid.webp" alt="μ² Studio — Solid to Liquid: Two-Photon Printing → Optical Fiber Signal → Liquid Form" width="96%" />
+  <img src="./assets/mu2_solid_to_liquid_full.webp" alt="μ² Studio — Solid to Liquid: Two-Photon Printing → Optical Fiber Signal → Liquid Form" width="96%" />
   <br/>
   <sub><b>Two-Photon Printing → Optical Fiber Signal → Liquid Glass Form</b> · <i>She builds what you cannot see. He designs what you can feel.</i> (Shanshan Li × Pengduo Li)</sub>
 </p>
