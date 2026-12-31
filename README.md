@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://lrz199911-coder.github.io"><img src="https://img.shields.io/badge/Portfolio-lrz199911--coder.github.io-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/pengduo-li-22402a459"><img src="https://img.shields.io/badge/LinkedIn-Pengduo%20Li-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/HIT%20Shenzhen-PhD%20Candidate%20(Optical%20Eng.%20%26%20IC)-1D4ED8?style=for-the-badge" alt="HIT Shenzhen PhD Candidate in Optical Engineering & Integrated Circuits" />
   <img src="https://img.shields.io/badge/Apple%20Developer-iOS%20%2F%20SwiftUI-0F172A?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Developer" />
   <img src="https://img.shields.io/badge/%CE%BC%C2%B2%20Studio-Solid%20in%20Science.%20Fluid%20in%20Design.-6366F1?style=for-the-badge" alt="mu2 Studio" />
