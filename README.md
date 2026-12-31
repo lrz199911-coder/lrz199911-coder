@@ -18,8 +18,30 @@
 
 <p align="center">
   <i>"Can technology feel as natural as water?"</i><br/>
-  <sub><b>Pengduo Li (Ethan Lee)</b> · PhD Candidate in <b>Optical Engineering &amp; Integrated Circuits</b> @ Harbin Institute of Technology, Shenzhen · <b>Apple Developer</b> · Co-creator of <b>μ² Studio</b></sub>
+  <sub><b>Pengduo Li (Ethan Lee)</b> · PhD Candidate in <b>Optical Engineering &amp; Integrated Circuits</b> @ Harbin Institute of Technology, Shenzhen · <b>Apple Developer</b> · Co-creator of <b>μ² Studio</b></sub><br/>
+  <sub><b>李鹏铎</b> · 哈尔滨工业大学（深圳）<b>光学工程与集成电路</b>方向博士研究生 · <b>Apple Developer</b> · <b>μ² Studio</b> 联合主创</sub>
 </p>
+
+<details>
+<summary><b>🇨🇳 中文完整简介与作品速览（点击展开）</b></summary>
+
+<br/>
+
+- **个人身份**：哈尔滨工业大学（深圳）**光学工程与集成电路**方向博士研究生、注册 **Apple Developer**，与李姗姗（Shanshan Li）共同创立跨学科科研设计工作室 **μ² Studio**（*Solid in Science. Fluid in Design.* —— 科研极致严谨，交互如水灵动）。
+- **核心科研方向**：
+  - **光学传感与超高精密测量**：光纤干涉测量、分布式感知、多芯/单芯微腔传感，以及融合结构设计 → 多物理场仿真 → 实验数据分析的 AI 科研工作流；
+  - **微纳极端制造与双光子 3D 打印**：面向光纤端面开展亚微米级双光子聚合（TPP）直写制造；
+  - **集成电路与集成化传感系统**：光电协同解调、信号采集与嵌入式精密传感系统。
+- **代表荣誉**：**第十八届“挑战杯”全国大学生课外学术科技作品竞赛 全国三等奖**（2023 年 12 月，哈尔滨工业大学，作品：《高速超精密光纤式激光干涉仪——测量领域最精密的尺子》）。
+- **代表软件作品**：
+  - ❤️ [**心镜 INR · HeartMirror INR（华法林 Tracker）**](https://github.com/lrz199911-coder/HeartMirror-INR)（闭源展示 · **Apple App 已备案 · 上架中**）：零依赖原生 SwiftUI iOS 抗凝助手，1/4 片精准排药、历史剂量冻结、严格直线 INR 趋势与医生 30 秒复诊速览，已在中欧美三洲内测。
+  - 💧 [**水境音乐 · LiquidEcho**](https://github.com/lrz199911-coder/LiquidEcho)（闭源展示 · **Apple App 已备案 · 上架中**）：融合 Apple 液态玻璃与 WebGL2 / GLSL 实时水波纹折射着色器的原生 iOS 音乐播放器，搭载 `AVAudioEngine` 实时 DSP 音效。
+  - 🫧 [**AI-Usage**](https://github.com/lrz199911-coder/AI-Usage)（MIT 开源）：108 个纯 Go 文件、零 cgo 零 WebView 的原生 Win32 磨砂/液态玻璃桌面浮窗，含 40+ 项单测。
+  - 🗂️ [**Subspace**](https://github.com/lrz199911-coder/Subspace)（MIT 开源）：Go + 原生 WebView2 本地订阅可视化与多币种汇总管理工具。
+  - 🧭 [**NodePad-Studio**](https://github.com/lrz199911-coder/NodePad-Studio)（MIT 开源）：单文件内嵌 Go + HTML5/SVG 节点工作流画板，含纯 Python PE 图标注入器。
+- **个人交互作品集官网（支持中英一键切换与实时 GLSL 水波纹交互）**：[lrz199911-coder.github.io](https://lrz199911-coder.github.io)
+
+</details>
 
 ---
 
