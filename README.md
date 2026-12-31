@@ -38,7 +38,7 @@ My work bridges **two scales of precision**:
 | Product | Platform / Domain | Highlights |
 | :--- | :--- | :--- |
 | ❤️ [**心镜 INR · HeartMirror INR**](https://github.com/lrz199911-coder/HeartMirror-INR) *(华法林 Tracker)* | `Native SwiftUI` · `iOS 26 Liquid Glass` · `Vision OCR` | 100% offline native iOS Warfarin & INR companion (1/4-tablet precision, historical dose freeze, 30-sec doctor summary, 5 languages). Private Beta across China, Europe & North America — **Apple App Store ICP filing in progress, launching soon (`Apple App 备案中 · 即将上架`)**. *(Closed-source showcase)* |
-| 💧 [**水境音乐 · Glass Player**](https://github.com/lrz199911-coder/Glass-Player) | `iOS 17+` · `SwiftUI` · `WebGL2 / GLSL` · `AVAudioEngine` | Liquid Glass iOS music player turning touch & drumbeats into real-time WebGL2 water ripples and optical caustics, with native 512-bin DSP audio presets (Studio / Concert / 3D Surround), Apple Music & lossless local import, and `WidgetKit` — **Apple App Store ICP filing in progress (`Apple App 备案中 · 即将上架`)**. *(Closed-source showcase)* |
+| 💧 [**水境音乐 · LiquidEcho**](https://github.com/lrz199911-coder/LiquidEcho) | `iOS 17+` · `SwiftUI` · `WebGL2 / GLSL` · `AVAudioEngine` | Liquid Glass iOS music player turning touch & drumbeats into real-time WebGL2 water ripples and optical caustics, with native 512-bin DSP audio presets (Studio / Concert / 3D Surround), Apple Music & lossless local import, and `WidgetKit` — **Apple App Store ICP filing in progress (`Apple App 备案中 · 即将上架`)**. *(Closed-source showcase)* |
 
 ---
 
@@ -49,7 +49,7 @@ My work bridges **two scales of precision**:
 - **Integrated Circuits & Sensing Systems** (`集成电路 · 集成化传感系统`): Photonic-electronic co-design, signal acquisition & embedded interrogation hardware bridging micro-scale optical transducers with real-world instruments.
 - **Selected Recognition**:
   - 🏆 **National Third Prize · 18th "Challenge Cup" National College Students' Extracurricular Academic Science & Technology Contest** (*Dec 2023*, Harbin Institute of Technology) — Team project: *"High-Speed Ultra-Precision Fiber-Optic Laser Interferometer — The Most Precise Ruler in Metrology"* (`《高速超精密光纤式激光干涉仪——测量领域最精密的尺子》`, co-sponsored by the Ministry of Education, CAST & CYLC).
-  - 📱 **Apple Developer · Independent iOS & Desktop Builder** — 2 native SwiftUI iOS apps (*HeartMirror INR* & *Glass Player*) currently in Apple App filing and launching soon on the App Store, alongside 3 MIT-licensed local-first Go desktop tools.
+  - 📱 **Apple Developer · Independent iOS & Desktop Builder** — 2 native SwiftUI iOS apps (*HeartMirror INR* & *LiquidEcho*) currently in Apple App filing and launching soon on the App Store, alongside 3 MIT-licensed local-first Go desktop tools.
 
 ---
 
