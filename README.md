@@ -19,7 +19,7 @@
 <p align="center">
   <i>"Can technology feel as natural as water?"</i><br/>
   <sub><b>Pengduo Li (Ethan Lee)</b> · PhD Candidate in <b>Optical Engineering &amp; Integrated Circuits</b> @ Harbin Institute of Technology, Shenzhen · <b>Apple Developer</b> · Co-creator of <b>μ² Studio</b></sub><br/>
-  <sub><b>李鹏铎</b> · 哈尔滨工业大学（深圳）<b>光学工程与集成电路</b>方向博士研究生 · <b>Apple Developer</b> · <b>μ² Studio</b> 联合主创</sub>
+  <sub>哈尔滨工业大学（深圳）<b>光学工程与集成电路</b>方向博士研究生 · <b>Apple Developer</b> · <b>μ² Studio</b> 联合主创</sub>
 </p>
 
 <details>
