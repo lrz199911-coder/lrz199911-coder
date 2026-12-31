@@ -33,7 +33,7 @@
 
 ---
 
-### 📱 Native iOS Products · Apple App 备案中即将上架 *(Closed-Source)*
+### 📱 Native iOS Products · Apple App 已备案 · 上架中 *(Closed-Source)*
 
 <table>
   <tr>
@@ -48,16 +48,16 @@
       <br/><br/>
       <b>❤️ <a href="https://github.com/lrz199911-coder/HeartMirror-INR">心镜 INR · HeartMirror INR（华法林 Tracker）</a></b><br/>
       <sub><code>SwiftUI</code> · <code>Swift Charts</code> · <code>Vision OCR</code> · <code>5 Languages</code></sub><br/>
-      100% offline native iOS Warfarin &amp; INR companion with 1/4-tablet precision, historical dose freeze, strict linear INR trends &amp; 30-sec clinician summaries. Private Beta across China, Europe &amp; North America — <b>Apple App 备案中 · 即将上架</b>.
+      100% offline native iOS Warfarin &amp; INR companion with 1/4-tablet precision, historical dose freeze, strict linear INR trends &amp; 30-sec clinician summaries. Private Beta across China, Europe &amp; North America — <b>Apple App 已备案 · 上架中</b>.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lrz199911-coder/LiquidEcho">
-        <img src="https://raw.githubusercontent.com/lrz199911-coder/LiquidEcho/main/assets/liquidecho_hero.jpg" alt="LiquidEcho" width="100%" />
+        <img src="https://raw.githubusercontent.com/lrz199911-coder/LiquidEcho/main/assets/liquidecho_hero_v2.jpg" alt="LiquidEcho" width="100%" />
       </a>
       <br/><br/>
       <b>💧 <a href="https://github.com/lrz199911-coder/LiquidEcho">水境音乐 · LiquidEcho</a></b><br/>
       <sub><code>iOS 17+</code> · <code>WebGL2 / GLSL</code> · <code>AVAudioEngine DSP</code> · <code>WidgetKit</code></sub><br/>
-      Liquid Glass iOS music player turning touch &amp; drumbeats into real-time WebGL2 water ripples and optical caustics, powered by native 512-bin DSP presets (Studio / Concert / 3D Surround) &amp; Apple Music / lossless import — <b>Apple App 备案中 · 即将上架</b>.
+      Liquid Glass iOS music player turning touch &amp; drumbeats into real-time WebGL2 water ripples and optical caustics, powered by native 512-bin DSP presets (Studio / Concert / 3D Surround) &amp; Apple Music / lossless import — <b>Apple App 已备案 · 上架中</b>.
     </td>
   </tr>
 </table>
