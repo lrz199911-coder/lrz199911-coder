@@ -31,7 +31,7 @@
 - **核心科研方向**：
   - **光学传感与超高精密测量**：光纤干涉测量、分布式感知、多芯/单芯微腔传感，以及融合结构设计 → 多物理场仿真 → 实验数据分析的 AI 科研工作流；
   - **微纳极端制造与双光子 3D 打印**：面向光纤端面开展亚微米级双光子聚合（TPP）直写制造；
-  - **集成电路与集成化传感系统**：光电协同解调、信号采集与嵌入式精密传感系统。
+  - **集成化光学传感系统**：自主搭建紧凑型集成化光学传感系统，摆脱传统光纤传感对庞杂台式光谱仪/激光器等复杂仪器的依赖，打通光电协同解调与实时软件读出。
 - **代表荣誉**：**第十八届“挑战杯”全国大学生课外学术科技作品竞赛 全国三等奖**（2023 年 12 月，哈尔滨工业大学，作品：《高速超精密光纤式激光干涉仪——测量领域最精密的尺子》）。
 - **代表软件作品**：
   - ❤️ [**心镜 INR · HeartMirror INR（华法林 Tracker）**](https://github.com/lrz199911-coder/HeartMirror-INR)（闭源展示 · **Apple App 已备案 · 上架中**）：零依赖原生 SwiftUI iOS 抗凝助手，1/4 片精准排药、历史剂量冻结、严格直线 INR 趋势与医生 30 秒复诊速览，已在中欧美三洲内测。
@@ -100,7 +100,7 @@
 
 - **Optical Sensing & Ultra-Precision Metrology** (`光学传感 · 分布式感知 · 超高精密测量`) — Fiber-optic interferometry, multi-core/single-core micro-cavity sensing, and AI-assisted sensor design → multiphysics simulation → data analysis workflows.
 - **Micro/Nano Extreme Manufacturing** (`微纳极端制造 · 双光子3D打印`) — Sub-micron direct laser writing two-photon polymerization (TPP) on optical fiber tips.
-- **Integrated Circuits & Sensing Systems** (`集成电路 · 集成化传感系统`) — Photonic-electronic co-design, signal acquisition, and embedded interrogation instruments.
+- **Integrated Optical Sensing Systems** (`集成电路 · 集成化光学传感系统`) — Engineered a compact integrated optical sensing system replacing complex, bulky benchtop optical instruments with unified photonic-electronic readout and real-time demodulation.
 - 🏆 **National Third Prize · 18th "Challenge Cup" National Contest** (*Dec 2023*, Harbin Institute of Technology) — Team project: *"High-Speed Ultra-Precision Fiber-Optic Laser Interferometer — The Most Precise Ruler in Metrology"* (`《高速超精密光纤式激光干涉仪——测量领域最精密的尺子》`, co-sponsored by MOE, CAST & CYLC).
 
 ---
