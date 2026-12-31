@@ -37,7 +37,7 @@ My work bridges **two scales of precision**:
 
 | Product | Platform / Domain | Highlights |
 | :--- | :--- | :--- |
-| ❤️ **HeartMirror INR · 心镜 INR** *(华法林抗凝)* | `Native SwiftUI` · `iOS 26 Liquid Glass` · `Vision OCR` | 100% offline native iOS Warfarin & INR companion (1/4-tablet precision, historical dose freeze, 30-sec doctor summary, 5 languages). Private Beta across China, Europe & North America — **Apple App Store ICP filing in progress, launching soon (`Apple App 备案中 · 即将上架`)**. |
+| ❤️ [**心镜 INR · HeartMirror INR**](https://github.com/lrz199911-coder/HeartMirror-INR) *(华法林 Tracker)* | `Native SwiftUI` · `iOS 26 Liquid Glass` · `Vision OCR` | 100% offline native iOS Warfarin & INR companion (1/4-tablet precision, historical dose freeze, 30-sec doctor summary, 5 languages). Private Beta across China, Europe & North America — **Apple App Store ICP filing in progress, launching soon (`Apple App 备案中 · 即将上架`)**. *(Closed-source product showcase)* |
 | 🤖 **Last Piece** *(ATOX APAC 2027)* | `Physical AI` · `Computer Vision` · `ESP32` · `3D Reconstruction` | **One broken part shouldn't end a product's life.** Desk-sized AI scanner companion + sub-millimeter vision metrology + automated watertight STL repair pipeline for circular manufacturing (UN SDG 12). |
 
 ---
