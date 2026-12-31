@@ -26,7 +26,7 @@
 ### 💧 μ² Studio · Solid to Liquid
 
 <p align="center">
-  <img src="./assets/mu2_solid_to_liquid_full.webp" alt="μ² Studio — Solid to Liquid: Two-Photon Printing → Optical Fiber Signal → Liquid Form" width="96%" />
+  <img src="./assets/mu2_solid_to_liquid_hd.webp" alt="μ² Studio — Solid to Liquid: Two-Photon Printing → Optical Fiber Signal → Liquid Form" width="96%" />
   <br/>
   <sub><b>Two-Photon Printing → Optical Fiber Signal → Liquid Glass Form</b> · <i>She builds what you cannot see. He designs what you can feel.</i> (Shanshan Li × Pengduo Li)</sub>
 </p>
