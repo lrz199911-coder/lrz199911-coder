@@ -23,6 +23,12 @@ My work bridges **two scales of precision**:
 
 > *"Can technology feel as natural as water?"* — I love turning complex physical measurements and everyday pain points into calm, responsive, zero-friction tools.
 
+<p align="center">
+  <img src="./assets/mu2_solid_to_liquid.webp" alt="μ² Studio — Solid to Liquid: Two-Photon Printing → Optical Fiber Signal → Liquid Glass Form" width="100%" />
+  <br/>
+  <sub><b>μ² Studio · Solid to Liquid</b> — Two-Photon Printing → Optical Fiber Signal → Liquid Glass Form (<i>Shanshan Li × Pengduo Li</i>)</sub>
+</p>
+
 ---
 
 ### 🚀 Open-Source Projects (MIT)
